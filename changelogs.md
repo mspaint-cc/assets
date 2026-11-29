@@ -4,6 +4,7 @@
 + Improved Game script loading handler
 + Improved Execute on Teleport
 + Improved performance while UI Tabs are being loaded in
++ Improved loading speed
 
 [Universal]
 + Fixed Mouse target on Mobile for Silent Aim and Aimbot
@@ -12,8 +13,12 @@
 + Fixed Exploit Auto Breaker Box
 
 [Fisch]
++ Added Delay slider for Drop Bobber
 + Added support for Alpha attribute
 + Improved Auto Starfall Server Hop
++ Improved Drop Bobber
++ Fixed issues with reeling and Auto Minigame
++ Fixed issues with some custom passives and special rods with the script
 + Fixed minor issue with Skip Loading Screen
 + Updated datatables
 
