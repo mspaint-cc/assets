@@ -1,43 +1,20 @@
 ```diff
 [mspaint]
-+ Added Use Display Names
-+ Improved Game script loading handler
-+ Improved Execute on Teleport
-+ Improved performance while UI Tabs are being loaded in
-+ Improved loading speed
-
-[Universal]
-+ Fixed Mouse target on Mobile for Silent Aim and Aimbot
++ Added "Skip Risky Feature Warnings"
++ Fixed Execute On Teleport
++ Fixed Spotify Dynamic Island
+- Disabled "Discord Server" option for Spotify Dynamic Island (Discord disabled the intents for the bot)
 
 [DOORS]
-+ Fixed Exploit Auto Breaker Box
++ Fixed Godmode
 
 [Fisch]
-+ Added Delay slider for Drop Bobber
-+ Added support for Alpha attribute
-+ Improved Auto Starfall Server Hop
-+ Improved Drop Bobber
-+ Fixed issues with reeling and Auto Minigame
-+ Fixed issues with some custom passives and special rods with the script
-+ Fixed minor issue with Skip Loading Screen
+- WE DO NOT RECOMMEND USING MSPAINT INSIDE FISCH AT THE MOMENT
+- WE ARE NOT RESPONSIBLE FOR ANY LOST PROGRESS, BANS OR WARNINGS YOU RECIEVE
++ Added support for Veiled Charybdis
++ Added Infinite Jump
++ Improved performance when Shake and Reeling minigames are active
++ Improved Auto Appraise performance a bit
++ Improved minigame and rod passive detection
 + Updated datatables
-
-[BABFT]
-+ Added Destroy All Obstacles FE (premium only)
-+ Added Preview and Requirements information
-+ Added support for loading Minecraft Schematics (.schem, .schematic, .litematic, .nbt) through Auto Build
-+ Added Use Alternative Blocks to Auto Build and Image Builder
-+ Added Anti Water
-+ Added Max Click Distance
-+ Added Show Limited Items
-+ Added Fling Player/All
-+ Added Shority Yourself/Player (the player needs to be on a plot that you can build on)
-+ Added Teleport to Christmas Event and Inner Cloud
-+ Improved Auto Build and Image Builder (premium only)
-+ Improved Auto Farm
-+ Improved Complete Quest
-+ Reogranized the Main tab
-+ Fixed Claim All Codes
-+ Fixed Fly
-~ Auto Build and Image Builder is now Premium only
 ```
