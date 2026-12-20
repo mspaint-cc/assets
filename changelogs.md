@@ -1,6 +1,6 @@
 ```diff
 [mspaint]
-+ Added "Skip Risky Feature Warnings"
++ Added Skip Risky Feature Warnings
 + Fixed Execute On Teleport
 + Fixed Spotify Dynamic Island
 - Disabled "Discord Server" option for Spotify Dynamic Island (Discord disabled the intents for the bot)
