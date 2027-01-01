@@ -1,20 +1,13 @@
 ```diff
 [mspaint]
-+ Added Skip Risky Feature Warnings
-+ Fixed Execute On Teleport
-+ Fixed Spotify Dynamic Island
-- Disabled "Discord Server" option for Spotify Dynamic Island (Discord disabled the intents for the bot)
-
-[DOORS]
-+ Fixed Godmode
++ Added Healthbar to ESP configuration
 
 [Fisch]
-- WE DO NOT RECOMMEND USING MSPAINT INSIDE FISCH AT THE MOMENT
-- WE ARE NOT RESPONSIBLE FOR ANY LOST PROGRESS, BANS OR WARNINGS YOU RECIEVE
-+ Added support for Veiled Charybdis
-+ Added Infinite Jump
-+ Improved performance when Shake and Reeling minigames are active
-+ Improved Auto Appraise performance a bit
-+ Improved minigame and rod passive detection
-+ Updated datatables
++ Added Items groupbox back
++ Added Remembrance rod support
++ Added Halibut Harpoon rod support
++ Added God Fights support (Legionnaire Lamprey, Helios Sunray, Tidecrasher Archon, Styx Angler, Kerauno Wyrm and Olympian Devil)
++ Improved Interactables sorting (Totems, Crates and more)
++ Improved item purchasing
++ Fixed Tranquility rod snapping mid catch
 ```
